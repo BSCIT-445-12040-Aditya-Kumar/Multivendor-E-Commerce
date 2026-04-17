@@ -5,6 +5,7 @@ import { useSelector } from "react-redux";
 import { RootState } from "@/redux/store";
 import { motion } from "framer-motion";
 import getAllOrdersData from "@/hooks/getAllOrderData";
+import ExportOrdersButton from "./ExportOrdersButton";
 
 export default function AllOrdersPage() {
   // Fetch all orders
@@ -49,13 +50,16 @@ export default function AllOrdersPage() {
     <div className="w-full p-4 sm:p-8 text-white">
 
       {/* HEADER */}
-      <div className="flex justify-between items-center mb-6">
-        <h1 className="text-2xl sm:text-3xl font-bold">
-          All Orders
-        </h1>
-        <p className="text-gray-300">
-          {orders.length} orders
-        </p>
+      <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6">
+        <div>
+          <h1 className="text-2xl sm:text-3xl font-bold">
+            All Orders
+          </h1>
+          <p className="text-gray-300">
+            {orders.length} orders
+          </p>
+        </div>
+        <ExportOrdersButton />
       </div>
 
       {/* ================= DESKTOP TABLE ================= */}

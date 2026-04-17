@@ -1,4 +1,23 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## Project Introduction
+
+🛒 Multivendor E-Commerce Website (Next.js)
+
+A full-stack Multivendor E-Commerce Platform built with Next.js that allows multiple vendors to register, manage their products, and sell through a single marketplace. Customers can browse products, add items to their cart, place orders, and track purchases seamlessly.
+
+The platform supports role-based access for Customers, Vendors, and Admins, enabling efficient management of products, orders, and users. Vendors can manage inventory and monitor sales, while admins control the overall system.
+
+Built using Next.js, Node.js, Express.js, MongoDB, and Tailwind CSS, the system ensures high performance, scalability, and secure data handling.
+
+✨ Key Features:
+
+Authentication (Login/Register with OTP reset)
+Product & inventory management
+Cart and checkout system
+Secure payment integration
+Order tracking & history
+Vendor dashboard with analytics
+Admin panel for system management
 
 ## Getting Started
 
